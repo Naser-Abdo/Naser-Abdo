@@ -4,7 +4,7 @@ Electronic engineering student working on embedded systems, PCB design and compu
 
 ## What I work on
 - **Embedded systems**: Arduino / ATmega328P, ESP32, Raspberry Pi
-- **PCB design**: Altium Designer and Eagle (schematics, 2-layer layout, DRC, Gerber output)
+- **PCB design**: Altium Designer and Eagle (schematics, 2-layer layout, DRC)
 - **Computer vision**: OpenCV, face recognition, YOLOv8 object and pose detection
 - **Web apps**: Python, Flask, SQLAlchemy
 
