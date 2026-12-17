@@ -12,8 +12,8 @@ Electronic engineering student working on embedded systems, PCB design and compu
 C / C++ · Python · MATLAB · Altium Designer · Eagle · OpenCV · YOLOv8 · Flask · Git · Electronics · IoT
 
 ## Projects
-- **AI-Based Security System Using Computer Vision**: a Raspberry Pi camera with face-recognition attendance, unknown-person alerts, PPE (helmet/vest) checks, fall detection, Telegram alerts and a live web dashboard.
-- **Obstacle-Avoiding Robot with Custom PCB**: an Arduino robot that scans with an ultrasonic sensor on a servo, an ATmega328P sensor-interface board designed in Altium, and chassis CAD.
+- **[AI-Based Security System Using Computer Vision](https://github.com/Naser-Abdo/AI-BASED-SECURITY-SYSTEM-USING-COMPUTER-VISION)**: a Raspberry Pi camera with face-recognition attendance, unknown-person alerts, PPE (helmet/vest) checks, fall detection, Telegram alerts and a live web dashboard.
+- **[Obstacle-Avoiding Robot with Custom PCB](https://github.com/Naser-Abdo/obstacle-robot-pcb)**: an Arduino robot that scans with an ultrasonic sensor on a servo, an ATmega328P sensor-interface board designed in Altium, and chassis CAD.
 - **Employee Attendance & Payroll Web App** (internship): a Flask web app with face-recognition check-in, overtime requests and monthly payroll.
 
-The project repositories are private. Details are available on request.
+The internship project is private client work. Details are available on request.
